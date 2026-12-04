@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "971348650004",
+    "project_id": "go-directly-64e21",
+    "storage_bucket": "go-directly-64e21.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:971348650004:android:9fcf7e3795132b89889f01",
+        "android_client_info": {
+          "package_name": "com.example.go_directly_dash"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADkaFaxITOg2p65KE30N-hDIUQjqwyCiw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:971348650004:android:5f07ab2c944f6b4f889f01",
+        "android_client_info": {
+          "package_name": "com.godirectly.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADkaFaxITOg2p65KE30N-hDIUQjqwyCiw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
